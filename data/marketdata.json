@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T15:11:42.496211+00:00",
+  "generated_at_utc": "2026-11-29T15:14:14.018034+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -153,8 +153,8 @@
     {
       "symbol": "CPLE3.SA",
       "name": "Copel",
-      "price": null,
-      "vol_annual": null
+      "price": 16.219999,
+      "vol_annual": 0.27730908
     },
     {
       "symbol": "CSAN3.SA",
