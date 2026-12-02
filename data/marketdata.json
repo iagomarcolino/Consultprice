@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T10:47:39.624942+00:00",
+  "generated_at_utc": "2026-12-02T01:30:11.901758+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -9,32 +9,32 @@
     {
       "symbol": "ABEV3.SA",
       "name": "Ambev",
-      "price": 16.02,
-      "vol_annual": 0.24733427
+      "price": 15.79,
+      "vol_annual": 0.24734315
     },
     {
       "symbol": "ALOS3.SA",
       "name": "Allos",
-      "price": 29.629999,
-      "vol_annual": 0.35728268
+      "price": 28.709999,
+      "vol_annual": 0.35820826
     },
     {
       "symbol": "ASAI3.SA",
       "name": "Assaí",
-      "price": 11.37,
-      "vol_annual": 0.65529547
+      "price": 11.12,
+      "vol_annual": 0.65553822
     },
     {
       "symbol": "AURE3.SA",
       "name": "Auren Energia",
-      "price": 13.28,
-      "vol_annual": 0.43633151
+      "price": 12.73,
+      "vol_annual": 0.43767967
     },
     {
       "symbol": "AXIA3.SA",
       "name": "Axia (Verificar Ticker)",
-      "price": 50.970001,
-      "vol_annual": 0.37114181
+      "price": 49.650002,
+      "vol_annual": 0.37173916
     },
     {
       "symbol": "AXIA6.SA",
@@ -45,350 +45,350 @@
     {
       "symbol": "AXIA7.SA",
       "name": "Axia (Verificar Ticker)",
-      "price": 51.459999,
-      "vol_annual": 0.36840406
+      "price": 50.040001,
+      "vol_annual": 0.36878357
     },
     {
       "symbol": "AZZA3.SA",
       "name": "Azzas 2154 (Arezzo+Soma)",
-      "price": 16.790001,
-      "vol_annual": 0.6531724
+      "price": 15.8,
+      "vol_annual": 0.65467744
     },
     {
       "symbol": "B3SA3.SA",
       "name": "B3",
-      "price": 17.25,
-      "vol_annual": 0.5286554
+      "price": 16.549999,
+      "vol_annual": 0.52970938
     },
     {
       "symbol": "BBAS3.SA",
       "name": "Banco do Brasil",
-      "price": 16.68,
-      "vol_annual": 0.43835491
+      "price": 17.15,
+      "vol_annual": 0.43883623
     },
     {
       "symbol": "BBDC3.SA",
       "name": "Bradesco (ON)",
-      "price": 14.63,
-      "vol_annual": 0.346791
+      "price": 14.1,
+      "vol_annual": 0.34805478
     },
     {
       "symbol": "BBDC4.SA",
       "name": "Bradesco (PN)",
-      "price": 16.049999,
-      "vol_annual": 0.37048747
+      "price": 15.42,
+      "vol_annual": 0.37187713
     },
     {
       "symbol": "BBSE3.SA",
       "name": "BB Seguridade",
-      "price": 38.16,
-      "vol_annual": 0.24203717
+      "price": 36.810001,
+      "vol_annual": 0.24359358
     },
     {
       "symbol": "BEEF3.SA",
       "name": "Minerva",
-      "price": 4.03,
-      "vol_annual": 0.50961141
+      "price": 3.8,
+      "vol_annual": 0.51043466
     },
     {
       "symbol": "BOVA11.SA",
       "name": "iShares Ibovespa",
-      "price": 175.970001,
-      "vol_annual": 0.2258941
+      "price": 171.869995,
+      "vol_annual": 0.22672082
     },
     {
       "symbol": "BPAC11.SA",
       "name": "BTG Pactual",
-      "price": 61.150002,
-      "vol_annual": 0.44518737
+      "price": 58.349998,
+      "vol_annual": 0.4467104
     },
     {
       "symbol": "BRAP4.SA",
       "name": "Bradespar",
-      "price": 16.66,
-      "vol_annual": 0.2742689
+      "price": 16.5,
+      "vol_annual": 0.27064687
     },
     {
       "symbol": "BRAV3.SA",
       "name": "Brava Energia (3R + Enauta)",
-      "price": 13.1,
-      "vol_annual": 0.401246
+      "price": 13.25,
+      "vol_annual": 0.40073411
     },
     {
       "symbol": "BRKM5.SA",
       "name": "Braskem",
-      "price": 1.98,
-      "vol_annual": 0.78031174
+      "price": 1.99,
+      "vol_annual": 0.7803475
     },
     {
       "symbol": "CEAB3.SA",
       "name": "C&A",
-      "price": 9.17,
-      "vol_annual": 0.75958381
+      "price": 8.61,
+      "vol_annual": 0.76118275
     },
     {
       "symbol": "CMIG4.SA",
       "name": "Cemig",
-      "price": 11.47,
-      "vol_annual": 0.25847376
+      "price": 11.29,
+      "vol_annual": 0.25867848
     },
     {
       "symbol": "CMIN3.SA",
       "name": "CSN Mineração",
-      "price": 5.29,
-      "vol_annual": 0.40542728
+      "price": 5.27,
+      "vol_annual": 0.40542994
     },
     {
       "symbol": "COGN3.SA",
       "name": "Cogna",
-      "price": 1.99,
-      "vol_annual": 0.6217964
+      "price": 1.89,
+      "vol_annual": 0.62304943
     },
     {
       "symbol": "CPFE3.SA",
       "name": "CPFL Energia",
-      "price": 44.549999,
-      "vol_annual": 0.27866384
+      "price": 43.66,
+      "vol_annual": 0.27899148
     },
     {
       "symbol": "CPLE3.SA",
       "name": "Copel",
       "price": 16.52,
-      "vol_annual": 0.2766191
+      "vol_annual": 0.27691755
     },
     {
       "symbol": "CSAN3.SA",
       "name": "Cosan",
-      "price": 3.95,
-      "vol_annual": 0.74946049
+      "price": 3.84,
+      "vol_annual": 0.74975392
     },
     {
       "symbol": "CSMG3.SA",
       "name": "Copasa",
-      "price": 64.290001,
-      "vol_annual": 0.38625698
+      "price": 63.880001,
+      "vol_annual": 0.38631724
     },
     {
       "symbol": "CSNA3.SA",
       "name": "CSN Siderúrgica",
-      "price": 4.01,
-      "vol_annual": 0.59342128
+      "price": 3.81,
+      "vol_annual": 0.59469868
     },
     {
       "symbol": "CURY3.SA",
       "name": "Cury Construtora",
-      "price": 28.860001,
-      "vol_annual": 0.43074989
+      "price": 28.290001,
+      "vol_annual": 0.43090641
     },
     {
       "symbol": "CXSE3.SA",
       "name": "Caixa Seguridade",
-      "price": 20.58,
-      "vol_annual": 0.23008423
+      "price": 20.040001,
+      "vol_annual": 0.23104977
     },
     {
       "symbol": "CYRE3.SA",
       "name": "Cyrela",
-      "price": 22.99,
-      "vol_annual": 0.66039111
+      "price": 22.09,
+      "vol_annual": 0.6609839
     },
     {
       "symbol": "CYRE4.SA",
       "name": "Cyrela (PN)",
-      "price": 21.790001,
-      "vol_annual": 0.84498772
+      "price": 21.030001,
+      "vol_annual": 0.84372572
     },
     {
       "symbol": "DIRR3.SA",
       "name": "Direcional",
-      "price": 10.17,
-      "vol_annual": 0.473184
+      "price": 10.01,
+      "vol_annual": 0.47318455
     },
     {
       "symbol": "EGIE3.SA",
       "name": "Engie Brasil",
-      "price": 27.049999,
-      "vol_annual": 0.28105784
+      "price": 26.34,
+      "vol_annual": 0.28162833
     },
     {
       "symbol": "EMBJ3.SA",
       "name": "Embraer (Verificar: EMBR3)",
-      "price": 107.019997,
-      "vol_annual": 0.39460883
+      "price": 106.690002,
+      "vol_annual": 0.39458474
     },
     {
       "symbol": "ENEV3.SA",
       "name": "Eneva",
-      "price": 29.92,
-      "vol_annual": 0.34052014
+      "price": 29.25,
+      "vol_annual": 0.34105631
     },
     {
       "symbol": "ENGI11.SA",
       "name": "Energisa",
-      "price": 56.0,
-      "vol_annual": 0.39598052
+      "price": 54.93,
+      "vol_annual": 0.39630062
     },
     {
       "symbol": "EQTL3.SA",
       "name": "Equatorial",
-      "price": 38.849998,
-      "vol_annual": 0.38565536
+      "price": 38.029999,
+      "vol_annual": 0.38600543
     },
     {
       "symbol": "FLRY3.SA",
       "name": "Fleury",
-      "price": 24.08,
-      "vol_annual": 0.35876826
+      "price": 23.799999,
+      "vol_annual": 0.35888921
     },
     {
       "symbol": "GGBR4.SA",
       "name": "Gerdau",
-      "price": 26.290001,
-      "vol_annual": 0.29153985
+      "price": 26.27,
+      "vol_annual": 0.29136341
     },
     {
       "symbol": "GOAU4.SA",
       "name": "Metalúrgica Gerdau",
-      "price": 11.97,
-      "vol_annual": 0.29504346
+      "price": 11.86,
+      "vol_annual": 0.29512122
     },
     {
       "symbol": "HAPV3.SA",
       "name": "Hapvida",
-      "price": 7.32,
-      "vol_annual": 1.02284673
+      "price": 7.15,
+      "vol_annual": 1.02288039
     },
     {
       "symbol": "HYPE3.SA",
       "name": "Hypera Pharma",
-      "price": 25.129999,
-      "vol_annual": 0.38714681
+      "price": 24.209999,
+      "vol_annual": 0.38695319
     },
     {
       "symbol": "IGTI11.SA",
       "name": "Iguatemi",
-      "price": 25.129999,
-      "vol_annual": 0.36766765
+      "price": 24.709999,
+      "vol_annual": 0.36791988
     },
     {
       "symbol": "IRBR3.SA",
       "name": "IRB Re",
-      "price": 66.959999,
-      "vol_annual": 0.33355382
+      "price": 66.349998,
+      "vol_annual": 0.33065601
     },
     {
       "symbol": "ISAE4.SA",
       "name": "ISA CTEEP (TRPL4)",
-      "price": 27.209999,
-      "vol_annual": 0.24288191
+      "price": 26.610001,
+      "vol_annual": 0.24352016
     },
     {
       "symbol": "ITSA4.SA",
       "name": "Itaúsa",
-      "price": 14.45,
-      "vol_annual": 0.28229829
+      "price": 13.95,
+      "vol_annual": 0.28372117
     },
     {
       "symbol": "ITUB4.SA",
       "name": "Itaú Unibanco",
-      "price": 43.82,
-      "vol_annual": 0.28138952
+      "price": 42.34,
+      "vol_annual": 0.28264925
     },
     {
       "symbol": "KLBN11.SA",
       "name": "Klabin",
-      "price": 16.76,
-      "vol_annual": 0.22107508
+      "price": 16.6,
+      "vol_annual": 0.22113589
     },
     {
       "symbol": "LREN3.SA",
       "name": "Lojas Renner",
-      "price": 10.28,
-      "vol_annual": 0.52419375
+      "price": 9.9,
+      "vol_annual": 0.52433405
     },
     {
       "symbol": "MBRF3.SA",
       "name": "Marfrig (Verificar: MRFG3)",
-      "price": 19.049999,
-      "vol_annual": 0.54484482
+      "price": 18.32,
+      "vol_annual": 0.54475169
     },
     {
       "symbol": "MGLU3.SA",
       "name": "Magazine Luiza",
-      "price": 12.16,
-      "vol_annual": 0.98278277
+      "price": 12.04,
+      "vol_annual": 0.98217818
     },
     {
       "symbol": "MOTV3.SA",
       "name": "Movida (Verificar: MOVI3)",
-      "price": 17.74,
-      "vol_annual": 0.38062089
+      "price": 17.459999,
+      "vol_annual": 0.380834
     },
     {
       "symbol": "MRVE3.SA",
       "name": "MRV",
-      "price": 5.82,
-      "vol_annual": 0.69698664
+      "price": 5.5,
+      "vol_annual": 0.69839918
     },
     {
       "symbol": "MULT3.SA",
       "name": "Multiplan",
-      "price": 30.870001,
-      "vol_annual": 0.37039976
+      "price": 30.0,
+      "vol_annual": 0.37094622
     },
     {
       "symbol": "NATU3.SA",
       "name": "Natura",
-      "price": 4.72,
-      "vol_annual": 1.22057158
+      "price": 4.41,
+      "vol_annual": 1.21997672
     },
     {
       "symbol": "PCAR3.SA",
       "name": "Pão de Açúcar",
-      "price": 3.75,
-      "vol_annual": 0.73263414
+      "price": 3.94,
+      "vol_annual": 0.7331911
     },
     {
       "symbol": "PETR3.SA",
       "name": "Petrobras (ON)",
-      "price": 46.98,
-      "vol_annual": 0.30740453
+      "price": 47.18,
+      "vol_annual": 0.30735993
     },
     {
       "symbol": "PETR4.SA",
       "name": "Petrobras (PN)",
-      "price": 41.830002,
-      "vol_annual": 0.28712886
+      "price": 41.790001,
+      "vol_annual": 0.28710753
     },
     {
       "symbol": "POMO4.SA",
       "name": "Marcopolo",
-      "price": 3.74,
-      "vol_annual": 0.39106206
+      "price": 3.59,
+      "vol_annual": 0.39219332
     },
     {
       "symbol": "PRIO3.SA",
       "name": "Prio (PetroRio)",
-      "price": 63.049999,
-      "vol_annual": 0.3490834
+      "price": 63.990002,
+      "vol_annual": 0.34827222
     },
     {
       "symbol": "PSSA3.SA",
       "name": "Porto Seguro",
-      "price": 45.5,
-      "vol_annual": 0.26886269
+      "price": 44.43,
+      "vol_annual": 0.2694305
     },
     {
       "symbol": "RADL3.SA",
       "name": "Raia Drogasil",
-      "price": 17.57,
-      "vol_annual": 0.47429845
+      "price": 16.99,
+      "vol_annual": 0.47499651
     },
     {
       "symbol": "RAIL3.SA",
       "name": "Rumo",
-      "price": 17.969999,
-      "vol_annual": 0.38680251
+      "price": 17.440001,
+      "vol_annual": 0.38749941
     },
     {
       "symbol": "RAIZ4.SA",
@@ -399,134 +399,134 @@
     {
       "symbol": "RDOR3.SA",
       "name": "Rede D'Or",
-      "price": 39.93,
-      "vol_annual": 0.36563942
+      "price": 39.549999,
+      "vol_annual": 0.36572525
     },
     {
       "symbol": "RECV3.SA",
       "name": "PetroReconcavo",
-      "price": 10.43,
-      "vol_annual": 0.35462794
+      "price": 10.58,
+      "vol_annual": 0.35393202
     },
     {
       "symbol": "RENT3.SA",
       "name": "Localiza",
-      "price": 34.869999,
-      "vol_annual": 0.58200717
+      "price": 31.6,
+      "vol_annual": 0.58716698
     },
     {
       "symbol": "RENT4.SA",
       "name": "Localiza (PN - Antiga)",
-      "price": 33.779999,
-      "vol_annual": 0.70536376
+      "price": 30.450001,
+      "vol_annual": 0.71207007
     },
     {
       "symbol": "SANB11.SA",
       "name": "Santander Brasil",
-      "price": 27.5,
-      "vol_annual": 0.30088039
+      "price": 27.700001,
+      "vol_annual": 0.30076193
     },
     {
       "symbol": "SBSP3.SA",
       "name": "Sabesp",
-      "price": 30.18,
-      "vol_annual": 0.34795308
+      "price": 29.629999,
+      "vol_annual": 0.34828521
     },
     {
       "symbol": "SLCE3.SA",
       "name": "SLC Agrícola",
-      "price": 16.780001,
-      "vol_annual": 0.25408571
+      "price": 16.98,
+      "vol_annual": 0.25426206
     },
     {
       "symbol": "SMAL11.SA",
       "name": "iShares Small Cap",
-      "price": 111.139999,
-      "vol_annual": 0.36220941
+      "price": 108.019997,
+      "vol_annual": 0.36285265
     },
     {
       "symbol": "SMFT3.SA",
       "name": "Smart Fit",
-      "price": 21.360001,
-      "vol_annual": 0.50137185
+      "price": 21.110001,
+      "vol_annual": 0.5013774
     },
     {
       "symbol": "SUZB3.SA",
       "name": "Suzano",
-      "price": 53.060001,
-      "vol_annual": 0.27697887
+      "price": 52.209999,
+      "vol_annual": 0.27719717
     },
     {
       "symbol": "TAEE11.SA",
       "name": "Taesa",
-      "price": 41.529999,
-      "vol_annual": 0.22611022
+      "price": 40.279999,
+      "vol_annual": 0.22741423
     },
     {
       "symbol": "TIMS3.SA",
       "name": "TIM",
-      "price": 22.610001,
-      "vol_annual": 0.28706044
+      "price": 21.73,
+      "vol_annual": 0.28881719
     },
     {
       "symbol": "TOTS3.SA",
       "name": "Totvs",
-      "price": 37.549999,
-      "vol_annual": 0.39184055
+      "price": 35.529999,
+      "vol_annual": 0.39423634
     },
     {
       "symbol": "UGPA3.SA",
       "name": "Ultrapar",
-      "price": 32.68,
-      "vol_annual": 0.33041588
+      "price": 31.450001,
+      "vol_annual": 0.33192176
     },
     {
       "symbol": "USIM5.SA",
       "name": "Usiminas",
-      "price": 5.21,
-      "vol_annual": 0.45622678
+      "price": 5.07,
+      "vol_annual": 0.45672114
     },
     {
       "symbol": "VALE3.SA",
       "name": "Vale",
-      "price": 57.599998,
-      "vol_annual": 0.26592401
+      "price": 57.09,
+      "vol_annual": 0.26600792
     },
     {
       "symbol": "VAMO3.SA",
       "name": "Vamos",
-      "price": 3.42,
-      "vol_annual": 0.90057832
+      "price": 3.25,
+      "vol_annual": 0.90111166
     },
     {
       "symbol": "VBBR3.SA",
       "name": "Vibra (BR Distribuidora)",
-      "price": 34.310001,
-      "vol_annual": 0.30011
+      "price": 32.84,
+      "vol_annual": 0.30217017
     },
     {
       "symbol": "VIVA3.SA",
       "name": "Vivara",
-      "price": 17.790001,
-      "vol_annual": 0.46698078
+      "price": 16.51,
+      "vol_annual": 0.47054705
     },
     {
       "symbol": "VIVT3.SA",
       "name": "Vivo",
-      "price": 35.389999,
-      "vol_annual": 0.2567258
+      "price": 34.490002,
+      "vol_annual": 0.25757648
     },
     {
       "symbol": "WEGE3.SA",
       "name": "WEG",
-      "price": 50.43,
-      "vol_annual": 0.31688891
+      "price": 49.509998,
+      "vol_annual": 0.31715351
     },
     {
       "symbol": "YDUQ3.SA",
       "name": "Yduqs (Estácio)",
-      "price": 11.41,
-      "vol_annual": 0.60038935
+      "price": 11.22,
+      "vol_annual": 0.60001415
     }
   ]
 }
