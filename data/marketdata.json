@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-03T21:30:12.353426+00:00",
+  "generated_at_utc": "2026-12-04T11:00:49.417577+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -93,8 +93,8 @@
     {
       "symbol": "BOVA11.SA",
       "name": "iShares Ibovespa",
-      "price": 168.169998,
-      "vol_annual": 0.22708519
+      "price": 168.360001,
+      "vol_annual": 0.22704768
     },
     {
       "symbol": "BPAC11.SA",
@@ -153,8 +153,8 @@
     {
       "symbol": "CPLE3.SA",
       "name": "Copel",
-      "price": 15.74,
-      "vol_annual": 0.27868527
+      "price": 15.57,
+      "vol_annual": 0.27849532
     },
     {
       "symbol": "CSAN3.SA",
@@ -393,8 +393,8 @@
     {
       "symbol": "RAIZ4.SA",
       "name": "Raízen",
-      "price": 16.950001,
-      "vol_annual": 6.06809281
+      "price": 17.549999,
+      "vol_annual": 6.03574526
     },
     {
       "symbol": "RDOR3.SA",
@@ -441,8 +441,8 @@
     {
       "symbol": "SMAL11.SA",
       "name": "iShares Small Cap",
-      "price": 104.82,
-      "vol_annual": 0.36331928
+      "price": 104.099998,
+      "vol_annual": 0.3634622
     },
     {
       "symbol": "SMFT3.SA",
@@ -507,8 +507,8 @@
     {
       "symbol": "VIVA3.SA",
       "name": "Vivara",
-      "price": null,
-      "vol_annual": null
+      "price": 15.44,
+      "vol_annual": 0.47171855
     },
     {
       "symbol": "VIVT3.SA",
