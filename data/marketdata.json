@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T22:58:56.268399+00:00",
+  "generated_at_utc": "2026-12-12T11:49:37.496908+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -393,8 +393,8 @@
     {
       "symbol": "RAIZ4.SA",
       "name": "Raízen",
-      "price": 15.0,
-      "vol_annual": 5.88786956
+      "price": 17.5,
+      "vol_annual": 5.86115672
     },
     {
       "symbol": "RDOR3.SA",
@@ -429,8 +429,8 @@
     {
       "symbol": "SBSP3.SA",
       "name": "Sabesp",
-      "price": 27.74,
-      "vol_annual": 0.34944184
+      "price": null,
+      "vol_annual": null
     },
     {
       "symbol": "SLCE3.SA",
