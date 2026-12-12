@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T11:49:37.496908+00:00",
+  "generated_at_utc": "2026-12-12T21:43:55.230795+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -429,8 +429,8 @@
     {
       "symbol": "SBSP3.SA",
       "name": "Sabesp",
-      "price": null,
-      "vol_annual": null
+      "price": 27.74,
+      "vol_annual": 0.34944184
     },
     {
       "symbol": "SLCE3.SA",
