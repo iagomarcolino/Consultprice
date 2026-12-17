@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T02:19:21.330127+00:00",
+  "generated_at_utc": "2026-12-17T12:33:31.008849+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -393,8 +393,8 @@
     {
       "symbol": "RAIZ4.SA",
       "name": "Raízen",
-      "price": 14.4,
-      "vol_annual": 5.81199858
+      "price": 13.9,
+      "vol_annual": 5.78484011
     },
     {
       "symbol": "RDOR3.SA",
