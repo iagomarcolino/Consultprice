@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T01:27:54.388077+00:00",
+  "generated_at_utc": "2026-12-18T12:08:56.931089+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -117,8 +117,8 @@
     {
       "symbol": "BRKM5.SA",
       "name": "Braskem",
-      "price": null,
-      "vol_annual": null
+      "price": 1.76,
+      "vol_annual": 0.78062946
     },
     {
       "symbol": "CEAB3.SA",
@@ -393,8 +393,8 @@
     {
       "symbol": "RAIZ4.SA",
       "name": "Raízen",
-      "price": 13.9,
-      "vol_annual": 5.78484011
+      "price": 12.35,
+      "vol_annual": 5.76199545
     },
     {
       "symbol": "RDOR3.SA",
