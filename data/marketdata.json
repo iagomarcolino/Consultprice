@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T01:13:59.646277+00:00",
+  "generated_at_utc": "2026-12-19T11:37:31.690431+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -93,8 +93,8 @@
     {
       "symbol": "BOVA11.SA",
       "name": "iShares Ibovespa",
-      "price": 162.300003,
-      "vol_annual": 0.22687097
+      "price": 162.690002,
+      "vol_annual": 0.22714677
     },
     {
       "symbol": "BPAC11.SA",
@@ -393,8 +393,8 @@
     {
       "symbol": "RAIZ4.SA",
       "name": "Raízen",
-      "price": 12.35,
-      "vol_annual": 5.76199545
+      "price": 13.8,
+      "vol_annual": 5.73566644
     },
     {
       "symbol": "RDOR3.SA",
@@ -441,8 +441,8 @@
     {
       "symbol": "SMAL11.SA",
       "name": "iShares Small Cap",
-      "price": 99.019997,
-      "vol_annual": 0.36356422
+      "price": null,
+      "vol_annual": null
     },
     {
       "symbol": "SMFT3.SA",
